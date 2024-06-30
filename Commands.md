@@ -1,6 +1,6 @@
 A short intro to the commands page
 
-## List of Commands (Alphabetical)
+# List of Commands (Alphabetical)
 * difficulty
 * election
 * give
@@ -10,3 +10,6 @@ A short intro to the commands page
 * rules
 * spin
 * trait
+***
+
+# Difficulty
