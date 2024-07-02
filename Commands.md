@@ -3,7 +3,9 @@ A short intro to the commands page
 
 ## Difficulty
 Type: Command
+
 Description: Randomly chooses and prints a difficulty to play.
+
 Parameters: None
 
 Data:
@@ -20,12 +22,16 @@ Prints 1 of the above difficulties.
 
 ## Election
 Type: Group
+
 Description: Manage elections.
+
 Parameters: N/A
 
 ### Start
 Type: Subcommand
+
 Description: Starts an election with the specified parameters.
+
 Parameters: votes, purpose
 
 Data:
@@ -36,7 +42,9 @@ Prints the ID of the created election.
 
 ### End
 Type: Subcommand
+
 Description: Ends the election with the specified ID.
+
 Parameters: id
 
 Data:
@@ -45,9 +53,46 @@ None
 Results:
 Prints the results of the indicated election.
 
+## Item
+Type: Command
+
+Description: Randomly chooses an item to be used with the specified trait.
+
+Parameters: requested_trait
+
+Data:
+| Item | Excluded from |
+| --- | --- |
+Crucifix            |        |
+Cursed Object       |Sabotage|
+D.O.T.S Projector   |        |
+EMF Reader          |        |
+Firelight           |        |
+Flashlight          |        |
+Ghost Writing Book  |        |
+Head Gear           |        |
+Igniter             |        |
+Incense             |        |
+Motion Sensor       |        |
+Parabolic Microphone|        |
+Photo Camera        |        |
+Salt                |        |
+Sanity Medication   |        |
+Sound Sensor        |        |
+Spirit Box          |        |
+Thermometer         |        |
+Tripod              |        |
+UV Light            |        |
+Video Camera        |        |
+
+Results:
+Prints 1 of the above items.
+
 ## Mode
 Type: Command
+
 Description: Randomly chooses and prints a gamemode to play.
+
 Parameters: None
 
 Data:
@@ -62,9 +107,35 @@ Data:
 Results:
 Prints 1 of the above modes.
 
+## Newgame
+Type: Compound
+
+Description: Randomly chooses a map, gamemode, and difficulty to play.
+
+Parameters: None
+
+Data: See Map, Mode, and Difficulty
+
+Results:
+Executes and Prints the results from the Map, Mode, and Difficulty commands.
+
+## Spin
+Type: Compound
+
+Description: Randomly chooses a trait and compatible map for the specified gamemode.
+
+Parameters: requested_mode
+
+Data: See Trait and Item
+
+Results:
+Executes and Prints the results from the Trait and Item commands.
+
 ## Trait
 Type: Command
-Description: 
+
+Description: Randomly chooses and prints a trait to play with the specified gamemode.
+
 Parameters: requested_mode
 
 Data:
